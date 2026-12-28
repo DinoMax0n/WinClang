@@ -1,1 +1,1 @@
-Bugs are not detected in LLVM23.1.0 (Unlikely to be broken in future minor versions) during build, **no** fix is required!
+In lldb 23.1.8 find a bug has been discovered in the file `lldb\source\API\SBFile.cpp`: an `#include <io.h>` is missing for the WIN32 platform. **The fix has been taken from the `main` branch of LLVM**

@@ -1,0 +1,15 @@
+﻿diff --git a/lldb/source/API/SBFile.cpp b/lldb/source/API/SBFile.cpp
+index ab8e6e1..54345f5 100644
+--- a/lldb/source/API/SBFile.cpp
++++ b/lldb/source/API/SBFile.cpp
+@@ -11,6 +11,10 @@
+ #include "lldb/Host/File.h"
+ #include "lldb/Utility/Instrumentation.h"
+ 
++#ifdef _WIN32
++#include <io.h>
++#endif
++
+ using namespace lldb;
+ using namespace lldb_private;
+ 
